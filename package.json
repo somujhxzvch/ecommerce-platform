@@ -1,0 +1,19 @@
+{
+  "name": "modern-ecommerce-platform",
+  "version": "1.0.0",
+  "description": "Production-ready Full-Stack E-Commerce Platform with Next.js, Express, MongoDB, and Stripe",
+  "main": "server/server.js",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build-client": "npm run build --prefix client",
+    "build-server": "npm run start --prefix server",
+    "zip": "node zip.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
